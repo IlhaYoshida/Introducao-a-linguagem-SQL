@@ -1,0 +1,2 @@
+--ao omitir o valor dos segundos o SQL o interpretará como 00
+SELECT '16:31'   

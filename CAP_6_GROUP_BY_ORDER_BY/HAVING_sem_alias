@@ -1,0 +1,6 @@
+--Exemplo para plataformas que não permitem aliases na instrução HAVING
+SELECT year, 
+SUM(precipitation) as total_precipitation
+FROM station_data
+GROUP BY year 
+HAVING SUM(PRECIPITATION) > 30 

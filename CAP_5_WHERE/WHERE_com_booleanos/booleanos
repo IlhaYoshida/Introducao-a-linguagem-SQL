@@ -1,0 +1,2 @@
+SELECT * FROM STATION_DATA
+WHERE tornado = 1 AND hail =  1;

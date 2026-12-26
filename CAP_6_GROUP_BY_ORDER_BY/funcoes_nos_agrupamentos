@@ -1,0 +1,4 @@
+SELECT month, round(AVG(temperature), 2) as avg_temp
+FROM STATION_DATA
+WHERE year >= 2000
+GROUP BY month

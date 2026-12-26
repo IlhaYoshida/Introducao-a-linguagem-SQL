@@ -1,0 +1,5 @@
+SELECT year,
+SUM(precipitation) as total_precipitation
+FROM station_data
+GROUP BY year
+HAVING total_precipitation > 30;

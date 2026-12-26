@@ -1,0 +1,5 @@
+INSERT INTO ATTENDEE (FIRST_NAME, LAST_NAME, PHONE, EMAIL, VIP)
+VALUES
+('Jon', 'Skeeter', 4802185842, 'john.skeeter@rex.net', 1),
+('San', 'Scala', 2156783401, 'sam,scala@gmail.com', 0),
+('Brittany', 'Fisher', 583285796, 'brittany,fisher@outlook.com', 0)

@@ -1,0 +1,13 @@
+--precipitação com tornado 
+SELECT year, month,
+SUM(precipitation) as tornado_precipitation
+FROM STATION_DATA
+WHERE tornado = 1
+GROUP BY year, month;
+
+--precipitação sem tornado
+SELECT year, month, 
+SUM(precipitation) as tornado_precipitation
+FROM STATION_DATA
+WHERE tornado = 0
+GROUP BY year, month;

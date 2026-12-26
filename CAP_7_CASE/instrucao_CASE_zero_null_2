@@ -1,0 +1,8 @@
+SELECT year,
+
+MAX(CASE WHEN tornado = 0 THEN precipitation ELSE NULL END)
+    as max_non_tornado_precipitation,
+MAX(CASE WHEN tornado = 1 THEN precipitation ELSE NULL END)
+    as max_tornado_precipitation
+FROM STATION_DATA
+GROUP BY year;

@@ -1,0 +1,3 @@
+--não usada no SQLite
+--maneira preferida de excluir dados em outras pçataformas, como o MySQL
+TRUNCATE TABLE ATTENDEE

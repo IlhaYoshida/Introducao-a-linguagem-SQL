@@ -1,0 +1,3 @@
+SELECT year, month, COUNT(*) AS record_count FROM STATION_DATA
+WHERE tornado = 1
+GROUP BY year, month;

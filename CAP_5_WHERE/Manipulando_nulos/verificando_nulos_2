@@ -1,0 +1,7 @@
+-- nao considera os nulos
+SELECT * FROM STATION_DATA
+WHERE precipitation <= 0.5;
+
+-- considera os nulos
+SELECT * FROM STATION_DATA
+WHERE precipitation IS NULL OR precipitation <= 0.5;

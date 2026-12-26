@@ -1,0 +1,5 @@
+SELECT year,
+SUM(precipitation) as tornado_precipitation
+FROM station_data
+WHERE tornado = 1
+GROUP BY year;
